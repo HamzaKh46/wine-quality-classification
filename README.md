@@ -21,7 +21,17 @@ Because the original scores are heavily imbalanced (most wines score 5–7), the
 [Wine Quality – White](https://archive.ics.uci.edu/dataset/186/wine+quality) from the UCI Machine Learning Repository (Cortez et al., 2009).
 4,898 samples, 11 numeric features, no missing values.
 
-Download `winequality-white.csv` and place it in the same folder as the notebook.
+The dataset is included in this repo as `winequality-white.csv` (semicolon-separated), with a short description of the variables in `metadata.txt`. It is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Project structure
+
+```
+├── wine_quality_classification.ipynb   # analysis & models
+├── winequality-white.csv               # dataset
+├── metadata.txt                        # variable descriptions
+├── requirements.txt
+└── README.md
+```
 
 ## Workflow
 
